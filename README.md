@@ -12,5 +12,5 @@ from hidden keys to a biscuit ransom to a phone call to the boss:
 
 `main.py` writes the line to `/output/entry.txt` (mode 644).
 Deterministic, no network, no input. Built for
-[The Funniest One-Line Excuse for Being Late](https://make.fun/c/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
+[The Funniest One-Line Excuse for Being Late](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010)
 on [make.fun](https://make.fun).
